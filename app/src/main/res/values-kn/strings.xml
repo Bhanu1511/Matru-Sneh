@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">ಮಾತೃ ಸ್ನೇಹ</string>
+    <string name="onboarding_title">ಮಾತೃ ಸ್ನೇಹ</string>
+    <string name="onboarding_name_label">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="onboarding_name_hint">ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="onboarding_edd_label">ನಿರೀಕ್ಷಿತ ಹೆರಿಗೆ ದಿನಾಂಕ</string>
+    <string name="onboarding_button">ಮುಂದುವರಿಯಿರಿ →</string>
+    <string name="back">← ಹಿಂದೆ</string>
+    <string name="cancel">ರದ್ದು ಮಾಡಿ</string>
+    <string name="save">ಸೇರಿಸಿ</string>
+    <string name="understood">ಅರ್ಥಮಾಡಿಕೊಂಡೆ</string>
+    <string name="home_kick">ಒದೆತ ಎಣಿಕೆ</string>
+    <string name="home_nutrition">ಪೋಷಣೆ</string>
+    <string name="home_danger">ಅಪಾಯದ ಚಿಹ್ನೆಗಳು</string>
+    <string name="home_checkup">ತಪಾಸಣೆ</string>
+    <string name="kick_title">ಒದೆತ ಎಣಿಕೆ</string>
+    <string name="kick_start">▶ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="kick_stop">⏹ ನಿಲ್ಲಿಸಿ</string>
+    <string name="danger_title">ಅಪಾಯದ ಚಿಹ್ನೆಗಳು</string>
+    <string name="danger_alert_title">ತಕ್ಷಣ PHC ಗೆ ಹೋಗಿ!</string>
+    <string name="nutrition_title">ಪೋಷಣೆ</string>
+    <string name="checkup_title">ತಪಾಸಣೆ</string>
+    <string name="checkup_add">+ ಹೊಸ ತಪಾಸಣೆ ಸೇರಿಸಿ</string>
+    <string name="checkup_empty">ಯಾವುದೇ ತಪಾಸಣೆ ಇಲ್ಲ</string>
+    <string name="notif_nutrition_title">ಪೋಷಣೆ ನೆನಪು</string>
+    <string name="notif_nutrition_msg">ಇಂದು ನಿಮ್ಮ ಆಹಾರ ಪಟ್ಟಿ ಭರ್ತಿ ಮಾಡಿ</string>
+    <string name="notif_checkup_title">ತಪಾಸಣೆ ನೆನಪು</string>
+    <string name="checkup_days">ದಿನಗಳು ಬಾಕಿ</string>
+    <string name="checkup_subtitle">ಮುಂಬರುವ ತಪಾಸಣೆಗಳು</string>
+    <string name="nutrition_subtitle">ದೈನಂದಿನ ಆಹಾರ ಪಟ್ಟಿ</string>
+    <string name="nutrition_progress">ಇಂದಿನ ಪ್ರಗತಿ</string>
+    <string name="nutrition_progress_en">ಇಂದಿನ ಪ್ರಗತಿ</string>
+    <string name="done_btn">✅ ಮುಗಿಯಿತು</string>
+    <string name="delete_btn">🗑 ಅಳಿಸಿ</string>
+</resources>

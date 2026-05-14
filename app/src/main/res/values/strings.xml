@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Matru-Sneh</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">ಮಾತೃ ಸ್ನೇಹ</string>
+    <string name="onboarding_subtitle">Matru-Sneh</string>
+    <string name="onboarding_name_label">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="onboarding_name_hint">Your name</string>
+    <string name="onboarding_edd_label">ನಿರೀಕ್ಷಿತ ಹೆರಿಗೆ ದಿನಾಂಕ</string>
+    <string name="onboarding_edd_hint">DD/MM/YYYY</string>
+    <string name="onboarding_button">ಮುಂದುವರಿಯಿರಿ →</string>
+
+    <!-- Home -->
+    <string name="home_kick">ಒದೆತ ಎಣಿಕೆ</string>
+    <string name="home_kick_sub">Kick Counter</string>
+    <string name="home_kick_desc">Track your baby\'s movements</string>
+    <string name="home_nutrition">ಪೋಷಣೆ</string>
+    <string name="home_nutrition_sub">Nutrition Plate</string>
+    <string name="home_nutrition_desc">Daily food checklist</string>
+    <string name="home_danger">ಅಪಾಯದ ಚಿಹ್ನೆಗಳು</string>
+    <string name="home_danger_sub">Danger Signs</string>
+    <string name="home_danger_desc">Check warning symptoms</string>
+    <string name="home_checkup">ತಪಾಸಣೆ</string>
+    <string name="home_checkup_sub">Check-up Countdown</string>
+    <string name="home_checkup_desc">Upcoming appointments</string>
+
+    <!-- Kick Counter -->
+    <string name="kick_title">ಒದೆತ ಎಣಿಕೆ</string>
+    <string name="kick_subtitle">Kick Counter</string>
+    <string name="kick_target">ಗುರಿ: 10 ಒದೆತಗಳು</string>
+    <string name="kick_target_sub">Target: 10 kicks</string>
+    <string name="kick_reached">✅ ಗುರಿ ತಲುಪಿದೆ!</string>
+    <string name="kick_reached_sub">Target reached!</string>
+    <string name="kick_start">▶ ಪ್ರಾರಂಭಿಸಿ  Start Session</string>
+    <string name="kick_stop">⏹ ನಿಲ್ಲಿಸಿ  Stop Session</string>
+    <string name="kick_warning_title">ಕಡಿಮೆ ಒದೆತಗಳು</string>
+    <string name="kick_warning_sub">Low kick count detected</string>
+    <string name="kick_warning_msg">2 ಗಂಟೆಯಲ್ಲಿ 10 ಕ್ಕಿಂತ ಕಡಿಮೆ ಒದೆತಗಳು.\nತಕ್ಷಣ PHC ಗೆ ಹೋಗಿ.</string>
+    <string name="kick_warning_msg_en">Fewer than 10 kicks recorded.\nPlease visit PHC immediately.</string>
+    <string name="understood">ಅರ್ಥಮಾಡಿಕೊಂಡೆ / Understood</string>
+
+    <!-- Danger Signs -->
+    <string name="danger_title">ಅಪಾಯದ ಚಿಹ್ನೆಗಳು</string>
+    <string name="danger_subtitle">Danger Signs</string>
+    <string name="danger_select">ನೀವು ಅನುಭವಿಸುತ್ತಿರುವ ಲಕ್ಷಣಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="danger_select_en">Select symptoms you are experiencing</string>
+    <string name="danger_alert_title">ತಕ್ಷಣ PHC ಗೆ ಹೋಗಿ!</string>
+    <string name="danger_alert_en">Go to PHC Immediately!</string>
+    <string name="danger_get_help">🚨 ತಕ್ಷಣ ಸಹಾಯ ಪಡೆಯಿರಿ  Get Help Now</string>
+
+    <!-- Nutrition -->
+    <string name="nutrition_title">ಪೋಷಣೆ</string>
+    <string name="nutrition_subtitle">Nutrition Plate</string>
+    <string name="nutrition_progress">ಇಂದಿನ ಪ್ರಗತಿ</string>
+    <string name="nutrition_progress_en">Today\'s progress</string>
+
+    <!-- Checkup -->
+    <string name="checkup_title">ತಪಾಸಣೆ</string>
+    <string name="checkup_subtitle">Check-up Countdown</string>
+    <string name="checkup_empty">ಯಾವುದೇ ತಪಾಸಣೆ ಇಲ್ಲ</string>
+    <string name="checkup_empty_en">No checkups scheduled yet</string>
+    <string name="checkup_add">+ ಹೊಸ ತಪಾಸಣೆ ಸೇರಿಸಿ  Add Checkup</string>
+    <string name="checkup_days">days remaining</string>
+
+    <!-- Common -->
+    <string name="back">← ಹಿಂದೆ</string>
+    <string name="cancel">ರದ್ದು / Cancel</string>
+    <string name="save">ಸೇರಿಸಿ / Save</string>
+    <string name="done_btn">✅ Done</string>
+    <string name="delete_btn">🗑 Delete</string>
+
+    <!-- Notifications -->
+    <string name="notif_nutrition_title">ಪೋಷಣೆ ನೆನಪು — Nutrition Reminder</string>
+    <string name="notif_nutrition_msg">ಇಂದು ನಿಮ್ಮ ಆಹಾರ ಪಟ್ಟಿ ಭರ್ತಿ ಮಾಡಿ / Fill your nutrition checklist today</string>
+    <string name="notif_checkup_title">ತಪಾಸಣೆ ನೆನಪು — Checkup Reminder</string>
+</resources>
